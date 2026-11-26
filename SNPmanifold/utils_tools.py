@@ -555,7 +555,7 @@ def train_VAE(self, num_epoch, stepsize, z_dim, beta, num_batch, is_cuda):
     
     if z_dim == None:
         
-        z_dim = int(np.min((np.ceil(self.cell_total / 2), np.ceil(self.SNP_total / 2))))
+        z_dim = int(np.min(np.min((np.ceil(self.cell_total / 2), np.ceil(self.SNP_total / 2))), 500))
     
     loss_fn = nn.BCELoss(reduction = 'none')
 
