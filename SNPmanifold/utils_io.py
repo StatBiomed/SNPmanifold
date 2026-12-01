@@ -149,7 +149,11 @@ def load_data(self, path, SNP_mask, AD, DP, VCF, variant_name, cell_name, prior)
     self.is_VCF = is_VCF
     self.AD_raw = AD_raw
     self.DP_raw = DP_raw
-    self.cell_index = cell_index
+
+    if is_cell_name == True:
+    
+        self.cell_index = cell_index
+
     self.is_cell_name = is_cell_name
     self.AF_mean = AF_mean
     self.AF_raw_missing_to_mean = AF_raw_missing_to_mean
