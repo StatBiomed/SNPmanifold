@@ -2699,7 +2699,18 @@ def save_h5ad_function(self, path_h5ad):
         
     """
     
-    adata_SNPmanifold = ad.AnnData(X = self.AF_filtered_missing_to_nan, obs = pd.DataFrame(index = self.cell_index[0][self.cell_filter].to_list()), var = self.VCF_filtered)
+    if self.is_cell_name == True:
+        
+        adata_SNPmanifold = ad.AnnData(X = self.AF_filtered_missing_to_nan, obs = pd.DataFrame(index = self.cell_index[0][self.cell_filter].to_list()), var = self.VCF_filtered)
+
+    elif self.is_cell_name == False:
+
+        adata_SNPmanifold = ad.AnnData(X = self.AF_filtered_missing_to_nan, obs = pd.DataFrame(index = np.arange(0, self.cell_filter.shape[0])[self.cell_filter].to_list()), var = self.VCF_filtered)
+    
+    if self.is_VCF == False:
+    
+        adata_SNPmanifold.var.columns = ['variant_name']
+    
     adata_SNPmanifold.obs['SNPmanifold_cluster'] = self.assigned_label
     adata_SNPmanifold.obs['UMAP1'] = self.embedding_2d[:, 0]
     adata_SNPmanifold.obs['UMAP2'] = self.embedding_2d[:, 1]
