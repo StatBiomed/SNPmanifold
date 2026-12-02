@@ -16,7 +16,7 @@ seaborn>=0.10.0
 # Inference
 torch
 scikit-learn>=0.23
-umap-learn==0.5.3
+umap-learn==0.5.7
 
 # Others
 tqdm
