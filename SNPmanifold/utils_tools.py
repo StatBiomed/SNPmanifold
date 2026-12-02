@@ -2705,7 +2705,7 @@ def save_h5ad_function(self, path_h5ad):
 
     elif self.is_cell_name == False:
 
-        adata_SNPmanifold = ad.AnnData(X = self.AF_filtered_missing_to_nan, obs = pd.DataFrame(index = np.arange(0, self.cell_filter.shape[0])[self.cell_filter].to_list()), var = self.VCF_filtered)
+        adata_SNPmanifold = ad.AnnData(X = self.AF_filtered_missing_to_nan, obs = pd.DataFrame(index = np.arange(0, self.cell_filter.shape[0])[self.cell_filter]), var = self.VCF_filtered)
     
     if self.is_VCF == False:
     
