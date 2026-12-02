@@ -16,7 +16,7 @@ Quick install can be achieved via pip (python 3.8 needed)
 
 ```bash
 # for stable version
-pip install -U SNPmanifold==1.0.0
+pip install -U SNPmanifold==1.1.0
 
 # or developing version
 pip install -U git+https://github.com/StatBiomed/SNPmanifold
