@@ -12,7 +12,7 @@ Some results are available at https://github.com/HoiManC/Spatial-MT-SNV.
 
 ## Installation
 
-Quick install can be achieved via pip (python 3.10 needed)
+Quick install can be achieved via pip (python 3.8 needed)
 
 ```bash
 # for stable version
@@ -26,7 +26,7 @@ Or set a conda environment before installing.
 Replace `$myenv` with the environment name you prefer.
 
 ```bash
-conda create -n $myenv python=3.10
+conda create -n $myenv python=3.8
 conda activate $myenv
 
 pip install -U git+https://github.com/StatBiomed/SNPmanifold
